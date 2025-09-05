@@ -1,0 +1,345 @@
+@media screen and (max-width:212px)
+{
+    body{
+        width: 100%;
+    }
+   
+.scname{
+    font-size: 0.5em;
+}
+#container{
+ display: none;
+}
+.img-container img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+}
+
+.text-container {
+    padding: 0px 20px 20px 20px;
+    border-radius: 20px;
+    background: rgb(0, 0, 0);
+    margin: -120px 0px 0px 0px;
+    line-height: 19px;
+    font-size: 14px;
+    transition: 1s;
+    color: white;
+  }
+
+}
+
+
+
+
+@media screen and (max-width:252px)
+{
+    body{
+        width: 100%;
+    }
+   
+.img-container img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+}
+
+.text-container {
+    padding: 0px 20px 20px 20px;
+    border-radius: 20px;
+    background: black;
+    margin: -120px 0px 0px 0px;
+    line-height: 19px;
+    font-size: 14px;
+    color: white;
+  }
+  .whitecard2{
+    color: #000000;
+    background-color: white;
+  }
+ }
+
+
+@media screen and (max-width:330px)
+{
+    body{
+        width: 100%;
+    }
+    .whitecard2{
+        color: #000000;
+        background-color: white;
+      }
+}
+
+
+  
+  
+@media screen and (max-width:530px)
+{
+body{
+    width: 100%;
+}
+#container{
+        display: none;
+       }
+
+label img{
+    width: 50px;
+    height: fit-content;
+    border-radius: 50%;
+}
+
+/*index*/
+
+.homeupdatesc{
+    background: linear-gradient(to top right ,rgb(23, 90, 0) , rgb(23, 0, 114));
+    border-radius: 50px;
+    padding: 10px;
+    transform: scale(.9);
+  }
+
+.homeupdatesc:hover{
+    transform: scale(.9);
+  }
+/*MANDPUBSYSTEM*/
+
+
+.tbmanpudi table {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    width: 100%;
+    transition: 1s;
+    transform: scale(1);
+    padding: 10px;
+  }
+  
+.tbmanpudi table:hover{
+    padding: 10px;
+    box-shadow: 0px 0px 200px rgb(0, 0, 0);
+
+}
+
+.tbmanpudi table img{
+    width: 50%;
+}
+.tbmanpudi table th{
+    display: flex;
+    border: .2px solid black;
+    text-align: center;
+    
+}
+.tbmanpudi table td{
+    display: block;
+}
+
+
+/*school manysys  */
+
+
+
+.restable
+{
+    transform: scale(1);
+    opacity: 1;
+    color: white;
+    width: 100%;
+    padding: 20px;
+}
+.restable table th{
+display: flex;
+border: 0.2px solid black;
+padding: 0 150px;
+
+}
+.restable table td{
+display: block;
+}
+
+/*about section*/
+.aboutbox{
+    border: 5px solid white;
+    padding: 10px;
+    scale: 1;
+    background: linear-gradient(rgb(238, 0, 255),rgb(0, 81, 255));
+    color: white;
+    margin: 20px;
+}
+.abtableres table span{
+    display: flex;
+    border: .2px solid black;
+    color: white;  
+}
+.abtableres table td{
+    display: block;
+}
+.aboutbox{
+    border-radius: 50px;
+}
+.blur{
+    opacity: 1;
+}
+.whitecard2{
+    transform: scale(1);
+}
+
+
+
+.restable
+       {    
+        opacity: 1;
+        width:100%;
+        margin: 20px;
+       }
+.whitecard2:hover{
+    scale: 1;
+    box-shadow: 0 0 80px 10px black;
+}
+   .whitecard2{
+    scale: 1;
+    margin: 10px;
+    background-color: black;
+}
+/*****************/
+.whitecard22{
+    background-color: white;
+    margin: 5px;
+    padding: 20px;
+    border-radius: 50px;
+    }
+
+    .thead{
+        text-align: center;
+    }
+.headtag{
+    background-color: black;
+    color: white;
+    text-align: center;
+    animation: headanim;
+    font-size: 20px;
+    animation-duration: 2s;
+    animation-delay: 5s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+    animation-direction: alternate-reverse;
+  }
+  @keyframes headanim {
+    0%{
+      border-radius: 50%;
+      transform: rotateY(60deg);
+      color: grey;
+  
+    }  
+    50%{
+      background-color: dimgrey;
+    }
+   
+    100%{
+      border-radius: 100px;
+      transform: rotateY(0deg);
+      color: white;
+  
+    }
+  }
+}
+ 
+@media screen and (max-width:646px)
+{
+#container{
+        display: none;
+       }
+       .whitecard2:hover{
+        scale: 1;
+        box-shadow: 0 0 80px 10px black;
+    }
+       .whitecard2{
+        scale: 1;
+        margin: 10px;
+        background-color: white;
+    }
+
+
+}
+
+
+@media screen and (max-width: 800px) {
+
+
+    .restable
+    {
+        transform: scale(1);
+        opacity: 1;
+        color: white;
+        margin: 20px;
+    }
+    .restable table th{
+    display: block;
+    border: 0.2px solid black;
+
+    
+    }
+    .restable table td{
+    display: inline-block;
+
+    }
+    .aboutimg img{
+        width: 100%;
+        display: inline-block;
+        border: 2px solid white;
+        margin: 2px ;
+        border-radius: 50px;
+      }
+      .aboutimg2{
+        float: right;
+      }
+
+}
+
+@media screen and (max-width:1198px)
+{
+    #container{
+        display: none;
+       }
+
+.flexcard{
+    display: none;
+}
+
+
+
+.restable
+{
+    transform: scale(1);
+    opacity: 1;
+    color: white;
+    width: 100%;
+    margin: 20px;
+}
+.restable table th{
+display: block;
+border: 0.2px solid black;
+padding: 0 150px;
+
+}
+.restable table td{
+display: flex;
+}
+
+}
+
+@media screen and (min-width:1198px)
+{
+.a-box{
+    display: none;
+}
+}
+
+
+@media  (max-width:5000px ){
+   
+    .aboutsc{
+        margin-left: 200px;
+        margin-right: 200px;
+    }
+    
+
+}

@@ -1,0 +1,768 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+
+
+}
+
+body {
+  animation: backcolor;
+  animation-duration: 50s;
+  animation-iteration-count: infinite;
+}
+@keyframes backcolor{
+0%{
+  background:linear-gradient(to right,#ad5389,#3c1053);
+}
+20%{
+  background: linear-gradient(to left,#333333,#dd1818);
+}
+40%{
+  background: linear-gradient(to right,#200122,#6f0000);
+}
+60%{
+  background: linear-gradient(to right,#43cea2,#185a9d);
+}
+80%{
+  background: linear-gradient(to right,#000000,#0f9b0f);
+}
+100%{
+  background: linear-gradient(to right,#4568dc,#b06ab3);
+}
+}
+
+
+
+body:hover::-webkit-scrollbar {
+  width: 5px;
+}
+
+body::-webkit-scrollbar {
+  width: 5px;
+}
+
+body::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 6px rgb(255, 255, 255);
+  background-color: white;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: rgb(0, 0, 0);
+}
+
+/**********SCNAME ANIMATION Start *******************/
+
+.scname {
+  height: calc(100% - 80px);
+  top: 100px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: -1;
+}
+
+
+.animate-charcter {
+  text-transform: uppercase;
+  background-image: linear-gradient(-225deg,
+      #4b861f 0%,
+      #6ad215 4%,
+      #16bdc0 29%,
+      #2113c0 30%,
+      #ff00d9 45%,
+      #fff800 60%);
+  background-size: auto auto;
+  background-clip: border-box;
+  background-size: 200% auto;
+  color: #fff;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textclip 5s linear infinite;
+  display: inline-block;
+  font-size: 90px;
+}
+
+@keyframes textclip {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.scname h3 {
+  margin: 0;
+  font-size: 50px;
+  font-family: cursive;
+  text-align: center;
+  background-color: grey;
+  padding: 50px;
+}
+
+/**********SCNAME ANIMATION End**************************/
+
+
+/**respons table*/
+
+
+.restable {
+  margin: 50px;
+  opacity: .5;
+
+
+  transform: scale(.8);
+  transition: 1.5s;
+}
+
+.restable:hover {
+  opacity: 1;
+  transform: scale(1);
+
+}
+
+.restable th {
+  text-align: center;
+  padding: 10px;
+  border-radius: 50px;
+}
+
+.restable td {
+  text-align: left;
+  padding: 5px 20px 5px 20px;
+}
+
+
+
+
+
+.loginsc{
+  color: white;
+}
+
+/***********PRELOADER START *********************************/
+
+
+
+
+/***********PRELOADER ENDS *********************************/
+
+
+.welcome {
+
+  color: greenyellow;
+  border-radius: 50px;
+  margin: 5px;
+  margin-top: 60px;
+  font-size: 20px;
+  display: block;
+}
+.scname {
+  color: rgb(21, 0, 255);
+  font-size: 1.5em;
+
+
+}
+
+
+
+#container {
+  z-index: 2;
+  box-shadow: 0 15px 50px 5px rgb(105, 105, 105);
+  background: white;
+  text-align: center;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 5em auto;
+  height: 450px;
+  width: 1200px;
+  transition: 0.5s;
+  transition-duration: .5s;
+  transform: scale(.8);
+
+}
+
+#container:hover {
+  box-shadow: 0 15px 50px 5px rgb(193, 60, 255);
+  border-radius: 50px;
+  transform: scale(1.1);
+}
+
+
+.card {
+  z-index: 1;
+  text-align: center;
+  overflow: hidden;
+  padding: 10px;
+  height: 100%;
+  float: left;
+  width: 50%;
+
+}
+
+
+
+
+#container .card h1 {
+  display: inline-block;
+  position: relative;
+  font-size: 35px;
+  color: #365a98;
+  font-family: imposible;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+#container p {
+  text-align: left;
+  font-size: 15px;
+  border: 0px dotted black;
+  height: 380px;
+  border-radius: 5px;
+  color: grey;
+  overflow-y: scroll;
+  transition: margin 0.5s;
+
+}
+
+#container p:hover {
+  margin: 20px;
+}
+
+p:hover::-webkit-scrollbar {
+  width: 5px;
+}
+
+p::-webkit-scrollbar {
+  width: 0px;
+}
+
+p::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 6px rgb(175, 175, 175);
+}
+
+p::-webkit-scrollbar-thumb {
+  background-color: grey;
+  outline: 1px solid slategray;
+}
+
+.principalimage {
+  transition: all 0.3s ease-out;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  width: 50%;
+  display: inline-block;
+}
+
+#container img {
+  width: 100%;
+  height: 100%;
+}
+
+.pri-info {
+  background: rgba(0, 0, 0, 0.662);
+  transition: all .5s ease-in-out;
+  transform: translateX(-99%);
+  position: absolute;
+  line-height: 5;
+  text-align: center;
+  font-size: 120%;
+  cursor: auto;
+  color: #FFF;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+}
+
+.pri-info h2 {
+  text-align: center
+}
+
+.principalimage:hover .pri-info {
+  transform: translateX(0);
+}
+
+.pri-info ul li {
+  transition: 0.3s ease;
+}
+
+.pri-info ul li:hover {
+  transform: translateX(2px) scale(1.2);
+}
+
+.principalimage:hover img {
+  transition: all 1s ease-out;
+}
+
+.principalimage:hover img {
+  transform: scale(2, 2);
+}
+
+
+
+/*For mobile View*/
+
+
+.a-box {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  /* transform: scale(.7); */
+  transition: 2s;
+}
+
+.a-box:hover {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  /* transform: scale(.8); */
+  transform: rotateY(360deg);
+}
+
+.img-container {
+  height: 200px;
+  width: 200px;
+  overflow: hidden;
+  border-radius: 50px 50px 50px 50px;
+  display: inline-block;
+}
+
+.img-container img {
+  height: 250px;
+  transition: 2s;
+}
+
+
+.text-container {
+  padding: 120px 20px 20px 20px;
+  border-radius: 20px;
+  background: #fff;
+  margin: -120px 0px 0px 0px;
+  line-height: 19px;
+  font-size: 14px;
+  transition: 1s;
+}
+
+
+.text-container:hover {
+  box-shadow: 0px 0px 50px rgb(0, 0, 0);
+}
+
+.text-container h3 {
+  margin: 20px 0px 10px 0px;
+  color: #04bcff;
+  font-size: 18px;
+  transition: 1s;
+}
+
+
+
+
+
+
+
+/*HOME UPDATES*/
+
+.homeupdatesc {
+  border: 5px solid rgb(255, 255, 255);
+  border-radius: 30px;
+  display: block;
+  transition: 1s;
+  background-color: darkslategrey;
+  transform: scale(.5);
+  width: 100%;
+}
+
+.homeupdatesc:hover {
+  background: linear-gradient(to top right, rgb(23, 90, 0), rgb(23, 0, 114));
+  border-radius: 50px;
+  padding: 10px;
+  transform: scale(.8);
+
+}
+
+.homeupdatesc h1 {
+  text-align: center;
+  color: yellow;
+  transition: 2s;
+}
+
+.homeupdatesc h1:hover {
+
+  color: cyan;
+  transform: rotateX(360deg);
+}
+
+.homeupdatesc ul {
+  list-style-type: none;
+  text-align: center;
+}
+
+.homeupdatesc ul li a {
+
+  color: white;
+  transition: .5s;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+
+.homeupdatesc ul li a:hover {
+  color: black;
+  background-color: white;
+  border-radius: 50px;
+  font-size: 25px;
+
+}
+
+
+
+
+/*FOOTER*/
+.footer-index {
+  margin-top: 100px;
+  padding: 40px 0;
+  background-color: #ffffff;
+  color: rgb(226, 43, 116);
+
+}
+
+.footer-index ul {
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.footer-index li {
+  padding: 0 10px;
+}
+
+.footer-index ul a {
+  color: inherit;
+  text-decoration: none;
+  color: grey;
+  transition: .5s;
+
+}
+
+.footer-index ul a:hover {
+  color: rgb(255, 255, 255);
+  background-color: black;
+  border-radius: 20px;
+}
+
+
+.footer-index .copyright-index {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: black;
+  margin-bottom: 10px;
+
+}
+
+/********************About us page**************************/
+
+.aboutbox {
+  padding: 30px;
+  scale: .8;
+  background: linear-gradient(#ccac2b,#c84220);
+  color: white;
+  border: 5px solid white;
+  border-radius: 50px;
+}
+
+.aboutbox h1 {
+  color: rgb(17, 255, 0);
+  text-align: center;
+  transition: 2s;
+  font-size: 25px;
+}
+
+.aboutbox h1:hover {
+  color: rgb(0, 0, 0);
+  transform: rotateX(360deg);
+}
+
+.aboutimg img{
+  width: 48%;
+  display: inline-flexbox;
+  border: 2px solid white;
+  margin: 2px ;
+  border-radius: 50px;
+  margin-bottom: 20px;
+}
+.aboutimg2{
+  float: right;
+}
+
+
+.abtableres table span{
+color: white;
+font-size: 20px;
+}
+
+
+
+
+
+/*FOOTER*/
+.footerabout {
+  margin-top: 100px;
+  padding: 40px 0;
+  background-color: #ffffff;
+  color: rgb(226, 43, 116);
+}
+
+.footerabout ul {
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.footerabout li {
+  padding: 0 10px;
+}
+
+.footerabout ul a {
+  color: inherit;
+  text-decoration: none;
+  color: grey;
+  transition: .5s;
+
+}
+
+.footerabout ul a:hover {
+  color: rgb(255, 255, 255);
+  background-color: black;
+  border-radius: 20px;
+}
+
+
+.footerabout .copyright {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: black;
+  margin-bottom: 10px;
+
+}
+
+/**********CULB AND SCHOOL*********************************************/
+.whitecard2{
+background-color: white;
+margin: 50px;
+padding: 50px;
+border-radius: 50px;
+}
+.thead{
+  color: white;
+  background:grey;
+  border-radius: 50px;
+  text-align: center;
+  padding: 10px;
+  margin: 20px;
+  border: 2px solid black;
+}
+.headtag{
+  background-color: black;
+  color: white;
+  text-align: center;
+  animation: headanim;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-fill-mode: both;
+  animation-direction: alternate-reverse;
+}
+@keyframes headanim {
+  0%{
+    border-radius: 50%;
+    transform: rotateY(60deg);
+    color: grey;
+
+  }  
+  50%{
+    background-color: dimgrey;
+  }
+ 
+  100%{
+    border-radius: 100px;
+    transform: rotateY(0deg);
+    color: white;
+
+  }
+}
+
+
+
+
+/*************Mandatory Public Disclosure***********************************/
+hr {
+  margin: 5px;
+  border: 2px solid white;
+}
+
+.tbmanpudi {
+  transition: 1s;
+  padding: 50px;
+}
+
+.tbmanpudi p {
+  text-align: center;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.tbmanpudi table {
+  background-color: rgb(255, 255, 255);
+  color: grey;
+  width: 100%;
+  transition: 1s;
+  transform: scale(.8);
+
+}
+
+.tbmanpudi table:hover {
+  padding: 50px;
+  color: black;
+  background-color: white;
+  transform: scale(1);
+  box-shadow: 20px 60px 20px grey;
+
+
+
+}
+
+.tbmanpudi table td a {
+  text-decoration: none;
+  color: grey;
+}
+
+.tbmanpudi table td a:hover {
+  color: black;
+}
+
+
+
+.spinhead {
+  color: rgb(119, 255, 0);
+  background-color: black;
+  text-align: center;
+  font-size: 25px;
+  transition: .5s;
+}
+
+.spinhead:hover {
+
+  color: yellow;
+  transform: rotateX(360deg);
+
+}
+
+
+/*HOUSE SYSTEM */
+
+.housebox {
+  padding: 30px;
+  scale: 1;
+  margin: 30px;
+  background: linear-gradient(rgb(38, 0, 128), purple);
+  color: white;
+  border-radius: 50px;
+  float: center;
+
+}
+
+.housebox h1 {
+  color: rgb(17, 255, 0);
+  text-align: center;
+  transition: 2s;
+}
+
+.housebox h1:hover {
+  color: yellow;
+  transform: rotateX(360deg);
+}
+
+
+/******nss Unit***********************************************/
+.whitecard {
+  background-color: grey;
+  padding: 0px;
+  border-radius: 20px;
+  margin: 0px;
+  transform: scale(.9);
+  transition: 1s;
+}
+
+.whitecard:hover {
+  background-color: white;
+  border-radius: 80px;
+  margin: 20px;
+  transform: scale(1);
+}
+
+.whitecard p {
+  background-color: rgba(127, 255, 212, .5);
+  border-radius: 0px;
+  border: 1px dashed black;
+}
+
+.whitecard ul {
+  padding: 50px;
+}
+.whitecard h1{
+  padding: 20px;
+}
+.whitecard h2{
+  text-align: center;
+}
+.whitecard  table{
+  padding: 20px;
+  color: white;
+  transition: 1s;
+}
+.whitecard  table:hover{
+  color: black;
+}
+
+.whitecard .mealimage1 {
+  display: inline-block;
+  width: 100%;
+}
+
+.whitecard .mealimage2 {
+  display: inline-block;
+  width: 100%;
+}
+
+
+/****** Acadmics > Admissions ********************************/
+.licre ul{
+  list-style-type: disc;
+}
+.licre li{
+  color: rgb(0, 46, 197);
+}
+.licre p{
+  color: crimson;
+}
+
+
+
+/*****Academics************************/
+
+
+
